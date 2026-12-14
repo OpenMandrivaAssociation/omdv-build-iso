@@ -29,9 +29,9 @@ xdg-desktop-portal-cosmic
 # Optional but wanted
 firefox
 file-roller
-clapper
-loupe
-glycin-loaders
+#clapper
+#loupe
+#glycin-loaders
 
 # Needed Task/Meta Packages
 task-pulseaudio
@@ -69,7 +69,7 @@ GConf2 #gtk dep
 gtk2-modules #gtk dep
 #gtk-xfce-engine
 gvfs
-gvfs-archive #gtk dep
+#gvfs-archive #gtk dep
 gvfs-fuse #gtk dep
 gvfs-gphoto2 #gtk dep
 gvfs-smb #gtk dep
